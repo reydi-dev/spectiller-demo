@@ -38,7 +38,7 @@ export default function Weather() {
       <ul>
         {weather.forecast.map((temperature, index) => <li key={index}>
           {["Tomorrow", "Day 2", "Day 3"][index]}
-          <b>{temperature}°{unit}</b>
+          <b>{format(temperature)}</b>
         </li>)}
       </ul>
     </section>
