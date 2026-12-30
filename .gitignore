@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/
+*.sqlite*
+*.db*
+.env*
+*.pem
+.npmrc
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
